@@ -287,3 +287,13 @@ All in `config.py`:
 Built on top of the open-source [Ultralytics YOLOv8](https://github.com/ultralytics/ultralytics)
 and [OpenCV](https://opencv.org/) libraries. Pretrained weights are trained
 on the [COCO dataset](https://cocodataset.org/) (80 common object classes).
+
+---
+
+## Author
+
+**Tanay Shukla**
+
+## Language
+
+Python
